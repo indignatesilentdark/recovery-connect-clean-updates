@@ -4,6 +4,8 @@ Portal de descargas y actualizaciones para Windows x64.
 
 Variante independiente de Recovery Connect para Lawyers Legal: oculta las tarjetas «Anuncio de Facebook» y «Anuncio de Instagram», su miniatura y el acceso a sus detalles. El saludo y los mensajes del chat se conservan.
 
+La versión **1.0.2** amplía la detección de tarjetas con títulos divididos, texto adicional o etiquetas de accesibilidad. Actualiza desde **Buscar actualizaciones** y reinicia la aplicación para aplicar el cambio.
+
 Desde **1.0.1**, esta versión es de atención manual: se retiraron el modo IA, su botón y panel, las claves API, las respuestas automáticas, la transcripción y el envío automático al CRM. No requiere configurar Gemini ni OpenAI.
 
 ## Descargar
