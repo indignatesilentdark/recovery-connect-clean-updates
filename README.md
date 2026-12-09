@@ -4,6 +4,8 @@ Portal de descargas y actualizaciones para Windows x64.
 
 Variante independiente de Recovery Connect para Lawyers Legal: oculta las tarjetas «Anuncio de Facebook» y «Anuncio de Instagram», su miniatura y el acceso a sus detalles. El saludo y los mensajes del chat se conservan.
 
+Desde **1.0.1**, esta versión es de atención manual: se retiraron el modo IA, su botón y panel, las claves API, las respuestas automáticas, la transcripción y el envío automático al CRM. No requiere configurar Gemini ni OpenAI.
+
 ## Descargar
 
 | Archivo | Uso |
@@ -19,7 +21,7 @@ Variante independiente de Recovery Connect para Lawyers Legal: oculta las tarjet
 
 1. Instala y abre **Recovery Connect Clean**.
 2. Vincula tu WhatsApp mediante el código QR.
-3. Si utilizarás el agente de Lawyers Legal, abre **IA · Pausada**, configura tu clave de Gemini u OpenAI, prueba la conexión y activa las respuestas.
+3. Atiende los chats manualmente desde la aplicación.
 
 La instalación utiliza `%LOCALAPPDATA%\Programs\Recovery Connect Clean`. La sesión y los ajustes se guardan en `%APPDATA%\RecoveryConnectClean`. Es independiente de Recovery Connect; requiere su propia vinculación y configuración inicial.
 
