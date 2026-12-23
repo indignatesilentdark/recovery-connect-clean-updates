@@ -2,6 +2,8 @@
 
 Portal de descargas y actualizaciones para Windows x64.
 
+Desde **1.0.5**, los usuarios pueden ver y copiar los correos electrónicos completos en chats, campos, tooltips y notificaciones. Actualiza desde **Buscar actualizaciones** y reinicia la aplicación para aplicar el cambio.
+
 Variante independiente de Recovery Connect para Lawyers Legal: oculta las tarjetas «Anuncio de Facebook» y «Anuncio de Instagram», su miniatura y el acceso a sus detalles. El saludo y los mensajes del chat se conservan.
 
 La versión **1.0.2** amplía la detección de tarjetas con títulos divididos, texto adicional o etiquetas de accesibilidad. Actualiza desde **Buscar actualizaciones** y reinicia la aplicación para aplicar el cambio.
